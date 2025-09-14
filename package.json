@@ -1,0 +1,25 @@
+{
+  "name": "finlit-ai-app",
+  "version": "1.0.0",
+  "description": "Financial Literacy and Market Analysis App with AI Assistant",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && nodemon index.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "test": "jest",
+    "start": "node server/index.js"
+  },
+  "keywords": ["finance", "ai", "education", "investment", "market-analysis"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  }
+}
+
